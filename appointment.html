@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Make an Appointment - AASHAY Kidney Care Centre</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <link rel="stylesheet" href="style.css?v=2" />
+  <link rel="icon" type="image/png" href="favicon.png?v=6" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <a href="index.html">
+          <img src="logo.png" alt="AASHAY Kidney Care Centre Logo" />
+        </a>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#conditions">Conditions</a></li>
+        <li><a href="index.html#faq">FAQs</a></li>
+        <li><a href="appointment.html" class="nav-cta">Make an Appointment</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- APPOINTMENT HEADER -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Make an Appointment</h1>
+      <p>Schedule your visit with Dr. Aashay Pandya</p>
+    </div>
+  </section>
+
+  <!-- APPOINTMENT SECTION -->
+  <section class="appointment-section">
+    <div class="container">
+      <div class="appointment-grid">
+        <!-- Map & Info -->
+        <div class="appointment-info">
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.076840742512!2d72.5601269!3d23.0576366!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e848987b0fb43%3A0x6b638f32230a109a!2sAkhbar%20Nagar%20Circle!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <div class="contact-info-box" style="margin-top: 32px; box-shadow: none; padding: 24px;">
+            <div class="contact-text-block">
+              <h3>Address</h3>
+              <p>707-710, Centrum Heights, Akhbarnagar Circle,<br>
+                Nava Vadaj, Ahmedabad, Gujarat 380013, India</p>
+              <p><strong>Phone :</strong> +91 98980 72886</p>
+              <p><strong>Email :</strong> ashaypandya@gmail.com</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Appointment Form -->
+        <div class="appointment-form-container">
+          <form class="contact-form appointment-form" id="makeAppointmentForm">
+            <h3>Patient Details</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="appName">Full Name *</label>
+                <input type="text" id="appName" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <label for="appPhone">Phone Number *</label>
+                <input type="tel" id="appPhone" placeholder="Mobile Number" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="appEmail">Email Address</label>
+              <input type="email" id="appEmail" placeholder="your@email.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="appService">Service Required *</label>
+              <div class="select-wrapper">
+                <select id="appService" required>
+                  <option value="" disabled selected>Select a service</option>
+                  <option value="General Consultation">General Consultation</option>
+                  <option value="Chronic Kidney Disease">Chronic Kidney Disease</option>
+                  <option value="Dialysis Management">Dialysis Management</option>
+                  <option value="Kidney Transplant">Kidney Transplant Evaluation</option>
+                  <option value="Glomerular Diseases">Glomerular Diseases</option>
+                  <option value="Acute Kidney Injury">Acute Kidney Injury</option>
+                  <option value="Hypertension & Diabetes">Hypertension & Diabetic Nephropathy</option>
+                  <option value="Other">Other</option>
+                </select>
+                <i class="ti ti-chevron-down select-icon"></i>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="appDesc">Brief Description of Problem *</label>
+              <textarea id="appDesc" rows="4" placeholder="Please describe your symptoms or reason for visit..."
+                required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full" style="margin-top: 10px;">Confirm Appointment</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="logo.png" alt="AASHAY Kidney Care Centre" />
+          <p>Expert kidney care with compassion and excellence. Trusted by thousands of patients.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#conditions">Conditions</a></li>
+            <li><a href="index.html#faq">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>📞 <a href="tel:9898072886">98980 72886</a></p>
+          <p>✉️ <a href="mailto:ashaypandya@gmail.com">ashaypandya@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AASHAY Kidney Care Centre | Dr. Aashay Pandya. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
